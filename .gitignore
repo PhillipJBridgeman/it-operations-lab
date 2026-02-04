@@ -1,0 +1,96 @@
+# =========================
+# OS / Editor Noise
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+ENV/
+
+pip-wheel-metadata/
+.eggs/
+*.egg-info/
+.eggs/
+
+# =========================
+# PowerShell
+# =========================
+*.psm1.tmp
+*.clixml
+
+# =========================
+# Logs & Output
+# =========================
+logs/
+*.log
+*.out
+*.tmp
+
+# =========================
+# Runtime / Generated Files
+# =========================
+output/
+reports/
+cache/
+temp/
+
+# =========================
+# Secrets (IMPORTANT)
+# =========================
+.env
+.env.*
+*.env
+
+secrets/
+credentials/
+keys/
+*.key
+*.pem
+*.pfx
+
+# =========================
+# Cloud / IaC
+# =========================
+*.tfstate
+*.tfstate.backup
+.terraform/
+terraform.tfvars
+
+# =========================
+# Archives & Binaries
+# =========================
+*.zip
+*.tar
+*.gz
+*.7z
+*.exe
+*.msi
+
+# =========================
+# Test Artifacts
+# =========================
+.coverage
+htmlcov/
+pytest_cache/
+
+# =========================
+# Misc
+# =========================
+node_modules/
+npm-debug.log*
